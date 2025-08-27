@@ -8,17 +8,17 @@ export default function Services() {
       {/* Main Services Overview */}
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold text-[#045494] mb-6">
             Your business IT outsourcing Partner
           </h2>
-          <p className="text-xl text-blue-600 font-semibold mb-8">
+          <p className="text-xl text-gray-600 font-semibold mb-8">
             Unbreakable IT + Compliant Financials in One Partnership
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
           <div className="space-y-6">
-            <p className="text-lg text-gray-700 leading-relaxed">
+            <p className="text-lg text-gray-800 leading-relaxed">
               We specialize in delivering <span className="font-semibold text-blue-600">24/7 global IT support</span> and 
               comprehensive financial management solutions tailored to your business needs. Our certified engineers provide 
               rapid on-site response (average 2-hour dispatch) to resolve technical issues before they impact your operations.

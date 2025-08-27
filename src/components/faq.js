@@ -116,7 +116,7 @@ const FAQ = () => {
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Header section */}
         <div className="text-left mb-12">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#045494] mb-6">
             Frequently Asked Questions
           </h2>
           <p className="text-lg text-gray-700 max-w-4xl">

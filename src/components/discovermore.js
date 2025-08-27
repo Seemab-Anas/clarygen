@@ -17,19 +17,19 @@ export default function AboutBanner() {
           </h1>
 
           <div className="space-y-6">
-            <h2 className="flex items-center gap-4 text-lg md:text-xl font-semibold">
+            <h2 className="flex items-center gap-4 text-lg md:text-xl font-semibold text-gray-800">
               <span className="bg-[#045494]/10 p-3 rounded-full">
                 <Globe2 className="w-6 h-6 text-[#045494]" />
               </span>
               Seamless IT Management & HMRC-Compliant Financial Services in One Platform
             </h2>
-            <h2 className="flex items-center gap-4 text-lg md:text-xl font-semibold">
+            <h2 className="flex items-center gap-4 text-lg md:text-xl font-semibold text-gray-800">
               <span className="bg-[#045494]/10 p-3 rounded-full">
                 <ShieldCheck className="w-6 h-6 text-[#045494]" />
               </span>
               24/7 Technology Security Meets Strategic Financial Optimization
             </h2>
-            <h2 className="flex items-center gap-4 text-lg md:text-xl font-semibold">
+            <h2 className="flex items-center gap-4 text-lg md:text-xl font-semibold text-gray-800">
               <span className="bg-[#045494]/10 p-3 rounded-full">
                 <Clock className="w-6 h-6 text-[#045494]" />
               </span>

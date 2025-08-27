@@ -74,7 +74,7 @@ const page = () => {
       <section className="pt-8 md:pt-16 bg-white">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-8">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#045494] mb-8">
               Who We Are
             </h2>
             <div className="text-lg md:text-xl text-gray-700 leading-relaxed space-y-6">
