@@ -88,7 +88,7 @@ export default function Services() {
           <div className="bg-white rounded-lg p-4 shadow-md hover:shadow-lg transition-shadow">
             <TrendingUp className="w-8 h-8 text-orange-600 mb-3" />
             <h3 className="text-base font-semibold mb-2 text-gray-900">Cost Reduction</h3>
-            <p className="text-gray-600 text-sm">1.60% operational cost savings</p>
+            <p className="text-gray-600 text-sm">64% operational cost savings</p>
           </div>
         </div>
 
