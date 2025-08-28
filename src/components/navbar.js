@@ -90,7 +90,7 @@ export default function Navbar() {
         {/* Desktop Button */}
         <div className="hidden md:block">
           <Link
-            href="/contactUs"
+            href="/contact-us"
             className="bg-[#0C4F8D] text-white px-6 py-3 rounded-full hover:bg-[#083865] transition"
           >
             Contact Us
@@ -186,7 +186,7 @@ export default function Navbar() {
           </details>
 
           <Link
-            href="/contactUs"
+            href="/contact-us"
             className="block bg-[#0C4F8D] text-white text-center py-3 rounded-full hover:bg-[#083865]"
             onClick={() => setIsMenuOpen(false)}
           >

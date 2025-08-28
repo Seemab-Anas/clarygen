@@ -40,7 +40,7 @@ export default function CookieConsent() {
               <p className="text-xs text-gray-300 mb-2">
                 We use essential cookies to make our site work. With your consent, we also use analytics cookies to understand usage and improve our services. You can choose to accept or decline non-essential cookies.
               </p>
-              <a href="/privacy" className="text-xs underline text-gray-300 hover:text-white">Cookie policy</a>
+              <a href="/privacy-policy" className="text-xs underline text-gray-300 hover:text-white">Cookie policy</a>
             </div>
             <button aria-label="Close" className="text-gray-400 hover:text-white" onClick={decline}>
               <X size={18} />

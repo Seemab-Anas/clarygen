@@ -29,7 +29,11 @@ export default function ContactForm() {
     message: "",
   });
   const [sending, setSending] = useState(false);
-  const [toast, setToast] = useState({ open: false, type: "success", message: "" });
+  const [toast, setToast] = useState({
+    open: false,
+    type: "success",
+    message: "",
+  });
 
   function showToast(type, message) {
     setToast({ open: true, type, message });
@@ -55,8 +59,8 @@ export default function ContactForm() {
     try {
       // Send via EmailJS
       const res = await emailjs.send(
-        "service_ulob2tq",   // <- replace with service ID
-        "template_1x7w6i7",  // <- replace with template ID
+        "service_ulob2tq", // <- replace with service ID
+        "template_1x7w6i7", // <- replace with template ID
         {
           from_name: form.name,
           reply_email: form.email,
@@ -64,7 +68,7 @@ export default function ContactForm() {
           company: form.company,
           message: form.message,
         },
-        "EQz9aKB2tM8Tb0ZO9"    // optional if you used emailjs.init above
+        "EQz9aKB2tM8Tb0ZO9" // optional if you used emailjs.init above
       );
 
       // EmailJS returns an object like { status: 200, text: 'OK' } on success
@@ -141,7 +145,8 @@ export default function ContactForm() {
               Get in touch with us
             </h2>
             <p className="mt-2 text-slate-400">
-              Please complete all the feilds below so that we can respond to your inquiry.
+              Please complete all the feilds below so that we can respond to
+              your inquiry.
             </p>
           </div>
 
@@ -253,32 +258,53 @@ export default function ContactForm() {
               </div>
 
               {/* Contact options */}
-              <div className="mt-6 space-y-4 text-slate-200">
-                <div>
-                  <div className="text-sm font-medium">Chat with us on</div>
-                  <a
-                    href="https://wa.me/447367062976"
-                    className="text-sm text-[var(--accent)] hover:underline"
-                  >
-                    Whatsapp
-                  </a>{" "}
-                  or call{" "}
-                  <a
-                    href="tel:+447367062976"
-                    className="text-sm text-[var(--accent)] hover:underline"
-                  >
-                    +44 7367 062976
-                  </a>
-                </div>
-
-                <div>
-                  <div className="text-sm font-medium">Write us</div>
-                  <a
-                    href="mailto:info@clarygen.com"
-                    className="text-sm text-[var(--accent)] hover:underline"
-                  >
-                    info@clarygen.com
-                  </a>
+              <div>
+                <div className="text-sm font-medium">Write us</div>
+                <div className="space-y-1">
+                  <div>
+                    <span className="text-xs text-slate-400">
+                      General Inquiries —{" "}
+                    </span>
+                    <a
+                      href="mailto:info@clarygen.com"
+                      className="text-sm text-[var(--accent)] hover:underline"
+                    >
+                      info@clarygen.com
+                    </a>
+                  </div>
+                  <div>
+                    <span className="text-xs text-slate-400">
+                      IT Support (Helpdesk) —{" "}
+                    </span>
+                    <a
+                      href="mailto:support@clarygen.com"
+                      className="text-sm text-[var(--accent)] hover:underline"
+                    >
+                      support@clarygen.com
+                    </a>
+                  </div>
+                  <div>
+                    <span className="text-xs text-slate-400">
+                      Sales & New Business —{" "}
+                    </span>
+                    <a
+                      href="mailto:sales@clarygen.com"
+                      className="text-sm text-[var(--accent)] hover:underline"
+                    >
+                      sales@clarygen.com
+                    </a>
+                  </div>
+                  <div>
+                    <span className="text-xs text-slate-400">
+                      Projects & Scheduling —{" "}
+                    </span>
+                    <a
+                      href="mailto:projects@clarygen.com"
+                      className="text-sm text-[var(--accent)] hover:underline"
+                    >
+                      projects@clarygen.com
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -290,13 +316,25 @@ export default function ContactForm() {
       {toast.open && (
         <div
           className={`fixed bottom-6 right-6 z-[9999] flex items-start gap-3 rounded-xl border px-4 py-3 shadow-lg backdrop-blur
-            ${toast.type === "success" ? "bg-emerald-900/20 border-emerald-500/30 text-emerald-200" : ""}
-            ${toast.type === "error" ? "bg-rose-900/20 border-rose-500/30 text-rose-200" : ""}
+            ${
+              toast.type === "success"
+                ? "bg-emerald-900/20 border-emerald-500/30 text-emerald-200"
+                : ""
+            }
+            ${
+              toast.type === "error"
+                ? "bg-rose-900/20 border-rose-500/30 text-rose-200"
+                : ""
+            }
           `}
         >
           <div className="mt-0.5">
-            {toast.type === "success" && <CheckCircle className="w-5 h-5 text-emerald-400" />}
-            {toast.type === "error" && <AlertCircle className="w-5 h-5 text-rose-400" />}
+            {toast.type === "success" && (
+              <CheckCircle className="w-5 h-5 text-emerald-400" />
+            )}
+            {toast.type === "error" && (
+              <AlertCircle className="w-5 h-5 text-rose-400" />
+            )}
           </div>
           <div className="pr-2 text-sm">{toast.message}</div>
           <button

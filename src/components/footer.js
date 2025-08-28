@@ -107,7 +107,7 @@ export default function Footer() {
                 <div>
                   <div className="text-xs text-white/80">Address</div>
                   <address className="not-italic mt-1 text-sm">
-                    82 JAMES CARTER ROAD MILDENHALL UNITED KINGDOM IP28 7DE
+                    82 James Carter Road, Mildenhall, United Kingdom, IP28 7DE
                   </address>
                 </div>
               </div>
@@ -168,11 +168,12 @@ export default function Footer() {
           </p>
 
           <div className="flex items-center gap-4">
-            <Link href="/privacy" className="text-sm text-white/80 hover:underline">
+            <Link href="/privacy-policy" className="text-sm text-white/80 hover:underline">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="text-sm text-white/80 hover:underline">
-              Terms
+            <span>|</span>
+            <Link href="/terms-conditions" className="text-sm text-white/80 hover:underline">
+              Terms & Conditions
             </Link>
           </div>
         </div>
